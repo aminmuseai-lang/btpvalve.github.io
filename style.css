@@ -164,32 +164,15 @@ h1, h2, h3 { font-weight: 800; line-height: 1.4; }
 
 .feature-media img { max-height: 480px; width: auto; object-fit: contain; }
 
-/* ---------- News ---------- */
-.news { padding: 72px 0; }
+/* ---------- About strip (one short line) ---------- */
+.about-strip { padding: 40px 0 56px; text-align: center; }
 
-.news-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 32px;
-  margin-top: 24px;
+.about-strip p {
+  font-size: 20px;
+  font-weight: 700;
+  max-width: 720px;
+  margin: 0 auto;
 }
-
-.news-card img {
-  aspect-ratio: 4 / 3;
-  object-fit: contain;
-  background: var(--grey-bg);
-  width: 100%;
-  margin-bottom: 16px;
-}
-
-.news-card h3 { font-size: 21px; margin-bottom: 8px; }
-
-.news-card p { color: #333; font-size: 16px; }
-
-/* ---------- Exhibitions / Locations ---------- */
-.exhibitions, .locations { padding: 56px 0; border-top: 1px solid var(--line); }
-
-.empty-state { color: var(--muted); }
 
 /* ---------- Contact band ---------- */
 .contact-band {
@@ -240,7 +223,6 @@ h1, h2, h3 { font-weight: 800; line-height: 1.4; }
 @media (max-width: 900px) {
   .feature-card { flex-direction: column; }
   .feature-text { padding: 32px 28px; }
-  .news-grid { grid-template-columns: 1fr; gap: 40px; }
   .footer-inner { grid-template-columns: 1fr 1fr; }
   .hero h1 { font-size: 38px; }
   .section-title { font-size: 28px; }
