@@ -2,6 +2,13 @@
    Dark left icon sidebar, dark hero, overlapping white cards,
    black footer over the inverted technical drawing, first-contact CTA inside the footer. */
 
+@font-face {
+  font-family: 'Agency FB';
+  font-style: normal;
+  font-weight: 700;
+  src: url('assets/fonts/AGENCYB.woff') format('woff');
+}
+
 :root {
   --red: #e2001a;
   --ink: #1a1a1a;
@@ -85,7 +92,18 @@ a { color: inherit; text-decoration: none; }
   gap: 24px;
 }
 
+.logo { display: flex; align-items: center; gap: 14px; }
+
 .logo img { height: 80px; width: auto; }
+
+.logo-text {
+  font-family: 'Agency FB', 'Arial Narrow', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  letter-spacing: 3px;
+  color: var(--ink);
+  white-space: nowrap;
+}
 
 .main-nav { display: flex; gap: 32px; flex-wrap: wrap; }
 
@@ -311,6 +329,7 @@ a { color: inherit; text-decoration: none; }
   body { font-size: 16px; }
   .header-inner { min-height: 0; padding: 12px 0; gap: 12px; flex-wrap: wrap; }
   .logo img { height: 56px; }
+  .logo-text { font-size: 20px; letter-spacing: 2px; }
   .main-nav { gap: 18px; order: 3; width: 100%; justify-content: center; }
   .main-nav a { font-size: 17px; }
   .hero-text h1 { font-size: 30px; }
