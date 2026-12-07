@@ -49,7 +49,14 @@ a { color: inherit; text-decoration: none; }
   flex-direction: column;
   align-items: center;
   gap: 26px;
-  padding-top: 64px;
+  padding-top: 26px;
+}
+
+.sidebar-title {
+  color: var(--red);
+  font-weight: 800;
+  font-size: 20px;
+  text-align: center;
 }
 
 .valve-sidebar a {
