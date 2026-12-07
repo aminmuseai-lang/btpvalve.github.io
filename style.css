@@ -262,18 +262,6 @@ a { color: inherit; text-decoration: none; }
   padding-bottom: 40px;
 }
 
-.logo-chip {
-  display: inline-block;
-  background: #fff;
-  border-radius: 8px;
-  padding: 12px 20px;
-  margin-bottom: 16px;
-}
-
-.logo-chip img { height: 76px; width: auto; }
-
-.follow { color: #c8c8c8; font-size: 16px; font-weight: 700; letter-spacing: 1px; }
-
 .footer-col h3 {
   color: var(--red);
   font-size: 20px;
